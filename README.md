@@ -13,7 +13,7 @@ Fashion Flex is a PHP + MySQL web application for renting and buying clothes. It
   - Manage clothes for sale
   - Manage rental inventory
   - View combined inventory
-  - Order Status dashboard
+  - Order Status dashboard. 
 
 ## Why Fashion Flex
 
